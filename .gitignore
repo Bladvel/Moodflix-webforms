@@ -1,0 +1,37 @@
+# Visual Studio files
+.vs/
+*.suo
+*.user
+*.ncb
+*.opensdf
+*.sdf
+*.tlog
+*.log
+*.bak
+*.resharper
+*.dotSettings
+*.pidb
+*.vshost.exe
+*.vshost.exe.config
+*.webtest
+TestResults/
+_ReSharper.*/
+packages/
+# NuGet packages
+*.nupkg
+# Build artifacts
+[Bb]in/
+[Oo]bj/
+# IIS Express
+*.vstemplate
+# User-specific files
+Thumbs.db
+Desktop.ini
+# Source Control
+*.scc
+# Temporary files
+~*
+# Compiled Help files
+*.chm
+# Local settings
+LocalSettings.xml
